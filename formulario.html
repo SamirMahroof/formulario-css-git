@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="formulario.css">
+    <title>Document</title>
+</head>
+<body>
+<div class="contenedor">
+	<main id="contactanos">
+		<section id="formulario">
+			<form action="../php/formulario.php" method="post" class="formulario">
+				<h2>CONTACTANOS</h2>
+				<p>¿Tienes alguna duda o quieres enviarnos una propuesta?</p>
+				<p>¡Mándanosla!</p>
+				<label for="nombre">Nombre</label>
+					<input id="nombre" name="nombre" size="40" class="campo"/>
+						
+				<label for="archivo">Correo electronico</label>
+					<input id="email" name="formulario_email" type="email" size="40" class="campo" />
+
+				<label for="mensaje">Mensaje</label>
+					<textarea id="mensaje" name="mensaje" size="80" rows="4" cols="80" class="campo"></textarea>
+
+				<div class="checkbox">
+					<input type="checkbox" id="privacidad">
+					<label for="privacidad">He leído y acepto la <a href="#">Política de Privacidad </a></label>
+				</div>
+				
+				<div class="botones">
+					<input type="submit" value="ENVIAR" class="boton"/>
+				</div>
+			</form>
+		</section>
+	</main>
+</div>
+</body>
+</html>
